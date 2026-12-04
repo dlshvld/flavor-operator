@@ -46,7 +46,7 @@ modules:
         - kwin-effect-roundcorners
         - kde-material-you-colors
         - plasma-panel-colorizer
-        - https://github.com/fosrl/windows-linux/releases/download/linux-0.2.0/pangolin-client-amd64-0.2.0.rpm
+        - https://github.com/fosrl/windows-linux/releases/download/linux-0.3.0/pangolin-client-amd64-0.3.0.rpm
     remove:
       auto-remove: true
       packages:

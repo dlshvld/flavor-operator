@@ -29,10 +29,8 @@ modules:
         - https://repository.mullvad.net/rpm/stable/mullvad.repo
       copr:
         - atim/starship
-        - imput/helium
         - matinlotfali/KDE-Rounded-Corners
         - wezfurlong/wezterm-nightly
-        - sneexy/zen-browser
       keys:
         # Brave Browser
         - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
@@ -42,14 +40,12 @@ modules:
         - wezterm
         - brave-origin
         - mullvad-browser
-        - helium-bin
         - syncthing
         - nextcloud-client
         - torbrowser-launcher
         - kwin-effect-roundcorners
         - kde-material-you-colors
         - plasma-panel-colorizer
-        - zen-browser
         - https://github.com/fosrl/windows-linux/releases/download/linux-0.2.0/pangolin-client-amd64-0.2.0.rpm
     remove:
       auto-remove: true
